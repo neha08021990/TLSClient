@@ -1,0 +1,19 @@
+{
+  "server": {
+    "host": "18.202.148.130",
+    "port": 3336
+  },
+  "certificates": {
+    "client_crt": "TLS_Test/client.crt",
+    "client_key": "TLS_Test/client.key",
+    "ca_crt": "TLS_Test/ca.crt"
+  },
+  "identity": {
+    "name": "Neha Verma",
+    "emails": ["nehaverma.jis@gmail.com"],
+    "skype": "neha.verma",
+    "birthdate": "08.02.1995",
+    "country": "Germany",
+    "address": [ "Frankfurt", "Im Lech 15", " Bad Homburg", "61350" ]
+  }
+}

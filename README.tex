@@ -1,0 +1,42 @@
+# 🔐 TLSClient – Secure Command-Based Client (C++ / OpenSSL)
+
+## 🧩 Overview
+**TLSClient** is a modular C++ application implementing a secure TLS communication client.
+It demonstrates real-world concepts like encrypted communication, command-driven message handling,
+and design patterns (Singleton, Command, and RAII).
+
+---
+
+## ⚙️ Features
+- ✅ Secure TLS handshake and encrypted communication using **OpenSSL**
+- ✅ Config-driven setup via `config.json`
+- ✅ Command processing using **CommandBus + ICommand** architecture
+- ✅ Modular structure: Config, Network, Command, Utility
+- ✅ Thread-safe I/O design with reader thread
+- ✅ Extensible for new commands (e.g., `HELO`, `END`, `POW`, `NAME`)
+- 🧠 Follows best C++ practices — RAII, exceptions, and clean resource management
+
+---
+
+## 📁 Folder Structure
+TLSClient/
+│
+├── config/
+│ └── config.json # Server, certs, and identity info
+│
+├── include/
+│ ├── Config/ConfigLoader.hpp # Loads JSON config
+│ ├── Network/TlsSession.hpp # Handles SSL/TLS connection
+│ ├── Command/ICommand.hpp # Command interface
+│ ├── Command/CommandBus.hpp # Dispatcher for incoming commands
+│ ├── Command/Commands.hpp # Implementations of HELO, POW, END, NAME
+│ ├── Util/OpenSSLInit.hpp # Meyers Singleton for OpenSSL init
+│ └── Util/Logger.hpp # (Optional) file logging
+│
+├── src/
+│ └── main.cpp # Application entry point
+│
+└── TLS_Test/ # Local certs and keys
+├── client.crt
+├── client.key
+└── ca.crt
